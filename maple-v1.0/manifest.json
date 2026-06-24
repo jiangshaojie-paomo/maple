@@ -1,0 +1,14 @@
+{
+  "name": "枫叶造模管理系统",
+  "short_name": "枫叶造模",
+  "description": "实验动物造模流程与任务管理",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F6F8",
+  "theme_color": "#2D6CDF",
+  "icons": [
+    { "src": "./assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
